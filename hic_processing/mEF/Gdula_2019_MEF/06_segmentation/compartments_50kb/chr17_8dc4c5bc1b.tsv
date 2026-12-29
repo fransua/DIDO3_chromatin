@@ -1,0 +1,10 @@
+#	start	end	rich in A	type
+chr17	61	261	0.44	A
+chr17	262	262	nan	B
+chr17	263	266	0.63	A
+chr17	267	267	nan	B
+chr17	268	538	0.42	A
+chr17	539	539	nan	B
+chr17	540	677	0.48	A
+chr17	678	678	nan	B
+chr17	679	1898	0.42	A

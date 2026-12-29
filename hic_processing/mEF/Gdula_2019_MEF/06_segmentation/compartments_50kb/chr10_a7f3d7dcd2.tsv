@@ -1,0 +1,14 @@
+#	start	end	rich in A	type
+chr10	63	149	0.42	B
+chr10	150	150	nan	A
+chr10	152	2543	0.41	B
+chr10	2544	2544	nan	A
+chr10	2545	2547	0.75	B
+chr10	2548	2548	nan	A
+chr10	2549	2551	0.71	B
+chr10	2552	2552	nan	A
+chr10	2553	2566	0.50	B
+chr10	2567	2568	0.95	A
+chr10	2569	2569	nan	B
+chr10	2570	2570	nan	A
+chr10	2571	2612	0.41	B

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Noto Sans, Liberation Sans, DejaVu Sans, sans-serif">
+<defs>
+  <linearGradient id="tad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FBE3DC"/><stop offset="1" stop-color="#E9907C"/></linearGradient>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F7F3F5"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C9B8C1" stroke-width="3"/></pattern>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="9" refY="7" orient="auto"><path d="M0,2 L12,7 L0,12 z" fill="#3A3F47"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<text x="40" y="62" font-size="38" font-weight="700" fill="#1F2430">DIDO3 sits where active transcription meets genome architecture</text>
+<text x="40" y="104" font-size="21" fill="#5A6170">Genome-wide binding, expression and Hi-C analysis in mouse embryonic stem cells</text>
+
+<!-- PANEL 1 -->
+<g transform="translate(40,140)">
+  <rect width="493" height="560" rx="14" fill="#F6F7F9"/>
+  <circle cx="44" cy="42" r="17" fill="#B0185A"/><text x="44" y="49" font-size="19" font-weight="700" fill="#FFF" text-anchor="middle">1</text>
+  <text x="72" y="50" font-size="24" font-weight="700" fill="#1F2430">Active chromatin</text>
+  <line x1="30" y1="230" x2="463" y2="230" stroke="#3A3F47" stroke-width="4" stroke-linecap="round"/>
+  <path d="M185,230 V198 H212" fill="none" stroke="#3A3F47" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="185" y="188" font-size="14" fill="#5A6170" text-anchor="middle">TSS</text>
+  <g fill="#EAE4D8" stroke="#A99F8C" stroke-width="2.5"><circle cx="62" cy="230" r="20"/><circle cx="128" cy="230" r="20"/><circle cx="370" cy="230" r="20"/><circle cx="436" cy="230" r="20"/></g>
+  <g stroke-width="2.5"><line x1="128" y1="210" x2="128" y2="197" stroke="#1B8A8F"/><circle cx="128" cy="190" r="7" fill="#1B8A8F"/>
+     <line x1="370" y1="210" x2="370" y2="197" stroke="#3E8E41"/><circle cx="370" cy="190" r="7" fill="#3E8E41"/>
+     <line x1="436" y1="210" x2="436" y2="197" stroke="#3E8E41"/><circle cx="436" cy="190" r="7" fill="#3E8E41"/></g>
+  <path d="M240,256 q-6,16 -20,10 t-22,8 t-22,2" fill="none" stroke="#7C8594" stroke-width="3" stroke-linecap="round"/>
+  <text x="150" y="268" font-size="14" fill="#7C8594" text-anchor="end">RNA</text>
+  <ellipse cx="270" cy="230" rx="54" ry="31" fill="#3F6FB5"/><text x="270" y="237" font-size="18" font-weight="700" fill="#FFF" text-anchor="middle">RNAPII</text>
+  <line x1="303" y1="150" x2="285" y2="200" stroke="#B0185A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="352" y1="150" x2="366" y2="181" stroke="#B0185A" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <text x="378" y="170" font-size="18" font-weight="700" fill="#B0185A">?</text>
+  <rect x="266" y="106" width="124" height="46" rx="23" fill="#B0185A"/><text x="328" y="136" font-size="20" font-weight="700" fill="#FFF" text-anchor="middle">DIDO3</text>
+  <g font-size="15" fill="#3A3F47"><circle cx="130" cy="308" r="7" fill="#1B8A8F"/><text x="144" y="313">H3K4me3</text><circle cx="260" cy="308" r="7" fill="#3E8E41"/><text x="274" y="313">H3K36me3</text></g>
+  <g font-size="18" fill="#1F2430">
+    <circle cx="36" cy="349" r="4" fill="#B0185A"/><text x="50" y="355">2,888 DIDO3 binding sites (ChIP-seq)</text>
+    <circle cx="36" cy="393" r="4" fill="#B0185A"/><text x="50" y="399">Extensive overlap with RNAPII and</text><text x="50" y="424">active chromatin marks</text>
+    <circle cx="36" cy="462" r="4" fill="#B0185A"/><text x="50" y="468">Strongest enrichment at regions</text><text x="50" y="493">marked by H3K36me3</text>
+  </g>
+</g>
+
+<!-- PANEL 2 -->
+<g transform="translate(553,140)">
+  <rect width="493" height="560" rx="14" fill="#F6F7F9"/>
+  <circle cx="44" cy="42" r="17" fill="#B0185A"/><text x="44" y="49" font-size="19" font-weight="700" fill="#FFF" text-anchor="middle">2</text>
+  <text x="72" y="50" font-size="24" font-weight="700" fill="#1F2430">Genome architecture</text>
+  <path d="M40,228 L215,228 L127.5,140.5 z" fill="url(#tad)"/><path d="M215,228 L453,228 L334,109 z" fill="url(#tad)"/>
+  <circle cx="127.5" cy="146" r="6" fill="#A8321F"/><circle cx="334" cy="115" r="6" fill="#A8321F"/>
+  <text x="127.5" y="212" font-size="16" fill="#7A2A1C" text-anchor="middle">TAD</text><text x="334" y="212" font-size="16" fill="#7A2A1C" text-anchor="middle">TAD</text>
+  <text x="145" y="128" font-size="14" fill="#7A2A1C">loop</text>
+  <line x1="30" y1="248" x2="463" y2="248" stroke="#3A3F47" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#E08A1E"><path d="M40,236 l11,20 h-22 z"/><path d="M215,236 l11,20 h-22 z"/><path d="M453,236 l11,20 h-22 z"/></g>
+  <g fill="#B0185A" stroke="#FFF" stroke-width="2"><circle cx="62" cy="248" r="8"/><circle cx="193" cy="248" r="8"/><circle cx="237" cy="248" r="8"/><circle cx="431" cy="248" r="8"/></g>
+  <text x="215" y="280" font-size="14" fill="#5A6170" text-anchor="middle">TAD boundary / loop anchor</text>
+  <g font-size="15" fill="#3A3F47"><path d="M150,283 l8,15 h-16 z" fill="#E08A1E" transform="translate(0,2)"/><text x="165" y="307">CTCF</text><circle cx="262" cy="302" r="7" fill="#B0185A"/><text x="276" y="307">DIDO3</text></g>
+  <g font-size="18" fill="#1F2430">
+    <circle cx="36" cy="349" r="4" fill="#B0185A"/><text x="50" y="355">DIDO3 is positioned non-randomly</text><text x="50" y="380">relative to CTCF-associated loops</text>
+    <circle cx="36" cy="418" r="4" fill="#B0185A"/><text x="50" y="424">Same pattern around TAD boundaries</text><text x="50" y="449">(Hi-C)</text>
+    <circle cx="36" cy="487" r="4" fill="#B0185A"/><text x="50" y="493">The DIDO3 C-terminal region</text><text x="50" y="518">co-immunoprecipitates with CTCF</text>
+  </g>
+</g>
+
+<!-- PANEL 3 -->
+<g transform="translate(1067,140)">
+  <rect width="493" height="560" rx="14" fill="#F6F7F9"/>
+  <circle cx="44" cy="42" r="17" fill="#B0185A"/><text x="44" y="49" font-size="19" font-weight="700" fill="#FFF" text-anchor="middle">3</text>
+  <text x="72" y="50" font-size="24" font-weight="700" fill="#1F2430">Gene programmes</text>
+  <text x="30" y="104" font-size="15" fill="#5A6170">DIDO3 protein</text>
+  <rect x="30" y="116" width="310" height="34" rx="6" fill="#E7C3D3"/>
+  <rect x="338" y="116" width="125" height="34" rx="6" fill="url(#hatch)" stroke="#B0185A" stroke-width="2" stroke-dasharray="6 4"/>
+  <g fill="#B0185A"><rect x="48" y="116" width="52" height="34"/><rect x="140" y="116" width="86" height="34"/><rect x="256" y="116" width="64" height="34"/></g>
+  <g font-size="14" font-weight="700" fill="#FFF" text-anchor="middle"><text x="74" y="138">PHD</text><text x="183" y="138">TFIIS_M</text><text x="288" y="138">SPOC</text></g>
+  <text x="400" y="172" font-size="14" fill="#B0185A" text-anchor="middle">C-terminal region</text><text x="400" y="190" font-size="14" fill="#B0185A" text-anchor="middle">disrupted in ΔE16</text>
+  <line x1="150" y1="166" x2="150" y2="214" stroke="#3A3F47" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="30" y="196" font-size="14" fill="#5A6170">RNA-seq</text>
+  <g font-size="17" font-weight="600" fill="#1F2430">
+    <rect x="30" y="226" width="433" height="34" rx="17" fill="#FFF" stroke="#C9CED8" stroke-width="2"/><text x="246" y="249" text-anchor="middle">Chromatin regulators</text>
+    <rect x="30" y="268" width="433" height="34" rx="17" fill="#FFF" stroke="#C9CED8" stroke-width="2"/><text x="246" y="291" text-anchor="middle">RNA-processing factors</text>
+    <rect x="30" y="310" width="433" height="34" rx="17" fill="#FFF" stroke="#C9CED8" stroke-width="2"/><text x="246" y="333" text-anchor="middle">Multiprotein transcription complexes</text>
+  </g>
+  <g font-size="18" fill="#1F2430">
+    <circle cx="36" cy="393" r="4" fill="#B0185A"/><text x="50" y="399">Genes bound by DIDO3 and altered in</text><text x="50" y="424">DIDO3ΔE16 stem cells are enriched</text><text x="50" y="449">for these three groups</text>
+  </g>
+</g>
+
+<!-- BOTTOM -->
+<g transform="translate(40,722)">
+  <rect width="1520" height="138" rx="14" fill="#FBF0F4"/>
+  <text x="28" y="44" font-size="15" font-weight="700" fill="#B0185A" letter-spacing="1.5">STILL TO BE TESTED</text>
+  <text x="28" y="80" font-size="20" fill="#1F2430">Does DIDO3 read H3K36-methylated chromatin directly?</text>
+  <text x="28" y="112" font-size="20" fill="#1F2430">Does DIDO3 contribute causally to three-dimensional genome organisation?</text>
+  <text x="1492" y="80" font-size="15" fill="#5A6170" text-anchor="end">These results are associations from genome-wide data;</text>
+  <text x="1492" y="104" font-size="15" fill="#5A6170" text-anchor="end">the drawings are schematic and not to scale.</text>
+</g>
+<text x="40" y="886" font-size="14" fill="#7C8594">Pons T*, Serra F*, et al. · bioRxiv 10.1101/2021.09.27.462041</text>
+</svg>

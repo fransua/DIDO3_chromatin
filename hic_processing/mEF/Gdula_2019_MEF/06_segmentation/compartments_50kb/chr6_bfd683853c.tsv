@@ -1,0 +1,6 @@
+#	start	end	rich in A	type
+chr6	62	966	0.40	B
+chr6	967	967	nan	A
+chr6	968	1845	0.42	B
+chr6	1846	1846	nan	A
+chr6	1847	2992	0.42	B

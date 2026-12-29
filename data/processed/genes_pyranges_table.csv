@@ -1,0 +1,801 @@
+,0,1
+0,chr1,"                      name Chromosome      Start        End  DIDO3Tirso_mark  \
+0            6330565B14Rik       chr1    9547948    9547948            False   
+1                 AI043035       chr1    9547948    9547948            False   
+2                     Adh8       chr1    9547948    9547948            False   
+3                      HOT       chr1    9547948    9547948            False   
+4                   Adhfe1       chr1    9547948    9547948            False   
+...                    ...        ...        ...        ...              ...   
+7168                  Cr-1       chr1  195176880  195176880            False   
+7169               Gm29726       chr1  195195308  195195308            False   
+7170  Feb06V2Rchr1-196.992       chr1  195291439  195291439            False   
+7171             Vmn2r-ps1       chr1  195291439  195291439            False   
+7172                Gm6424       chr1  195291439  195291439            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True       True         True          True   
+1          False       True       True         True          True   
+2          False       True       True         True          True   
+3          False       True       True         True          True   
+4          False       True       True         True          True   
+...          ...        ...        ...          ...           ...   
+7168       False       True      False        False          True   
+7169       False      False      False        False         False   
+7170       False      False      False        False         False   
+7171       False      False      False        False         False   
+7172       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+7168          False       False          False         False  
+7169          False       False          False         False  
+7170          False       False          False         False  
+7171          False       False          False         False  
+7172          False       False          False         False  
+
+[7173 rows x 14 columns]"
+1,chr2,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0           Gm13179       chr2    4594539    4594539            False   
+1             Wdr85       chr2   24962171   24962171            False   
+2              Dph7       chr2   24962171   24962171             True   
+3          AW060693       chr2   24962171   24962171            False   
+4     2810443J12Rik       chr2   24962171   24962171            False   
+...             ...        ...        ...        ...              ...   
+9209       EG432881       chr2  181896623  181896623            False   
+9210         Gm5466       chr2  181896623  181896623            False   
+9211        Gm40034       chr2  181914498  181914498            False   
+9212        Gm40035       chr2  181953192  181953192            False   
+9213        Gm14496       chr2  181991226  181991226            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True       True        False          True   
+1           True       True       True        False          True   
+2           True       True       True        False          True   
+3           True       True       True        False          True   
+4           True       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+9209       False      False      False        False          True   
+9210       False      False      False        False          True   
+9211       False      False      False        False         False   
+9212       False      False      False        False          True   
+9213       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+9209          False       False          False         False  
+9210          False       False          False         False  
+9211          False       False          False         False  
+9212          False       False          False         False  
+9213          False       False          False         False  
+
+[9214 rows x 14 columns]"
+2,chr3,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0            Gm5842       chr3   22081251   22081251            False   
+1          EG545506       chr3   22081251   22081251            False   
+2      LOC115486219       chr3   27108982   27108982            False   
+3            Lrriq4       chr3   30644507   30644507            False   
+4     4930558O21Rik       chr3   30644507   30644507            False   
+...             ...        ...        ...        ...              ...   
+5842       AI987742       chr3  159839650  159839650            False   
+5843       AI173978       chr3  159839650  159839650            False   
+5844        Gm19149       chr3  159882430  159882430            False   
+5845        Gm17843       chr3  159892240  159892240            False   
+5846   LOC115489765       chr3  159916361  159916361            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False      False       True        False          True   
+1          False      False       True        False          True   
+2          False       True       True        False         False   
+3          False       True       True        False          True   
+4          False       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+5842       False      False      False         True          True   
+5843       False      False      False         True          True   
+5844       False      False      False        False         False   
+5845       False      False      False        False         False   
+5846       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+5842           True        True          False          True  
+5843           True        True          False          True  
+5844          False       False          False         False  
+5845          False       False          False         False  
+5846          False       False          False         False  
+
+[5847 rows x 14 columns]"
+3,chr4,"              name Chromosome      Start        End  DIDO3Tirso_mark  \
+0     LOC115490074       chr4    3835146    3835146            False   
+1     LOC102638891       chr4   10987605   10987605            False   
+2         mir-3094       chr4   40993695   40993695            False   
+3          Mir3094       chr4   40993695   40993695            False   
+4     mmu-mir-3094       chr4   40993695   40993695            False   
+...            ...        ...        ...        ...              ...   
+6802   Vmn2r-ps159       chr4  156331103  156331103            False   
+6803          V2r8       chr4  156331103  156331103            False   
+6804   Vmn2r-ps160       chr4  156331103  156331103            False   
+6805      Vmn2r125       chr4  156344272  156344272            False   
+6806       Gm20782       chr4  156344272  156344272            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True         True          True   
+1          False      False       True        False          True   
+2          False       True       True        False         False   
+3          False       True       True        False         False   
+4          False       True       True        False         False   
+...          ...        ...        ...          ...           ...   
+6802       False      False      False        False         False   
+6803       False      False      False        False         False   
+6804       False      False      False        False         False   
+6805       False      False      False        False         False   
+6806       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+6802          False       False          False         False  
+6803          False       False          False         False  
+6804          False       False          False         False  
+6805          False       False          False         False  
+6806          False       False          False         False  
+
+[6807 rows x 14 columns]"
+4,chr5,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0      LOC102635844       chr5   23411345   23411345            False   
+1          AW990386       chr5   31202663   31202663            False   
+2            Zfp513       chr5   31202663   31202663             True   
+3     D430028M17Rik       chr5   31202663   31202663            False   
+4            Znf513       chr5   31202663   31202663            False   
+...             ...        ...        ...        ...              ...   
+6716          Recc3       chr5  151651208  151651208            False   
+6717           Rfc3       chr5  151651208  151651208            False   
+6718  2810416I22Rik       chr5  151651208  151651208            False   
+6719       AU022547       chr5  151651208  151651208            False   
+6720   LOC115490325       chr5  151700308  151700308            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True       True        False          True   
+1           True       True       True        False          True   
+2           True       True       True        False          True   
+3           True       True       True        False          True   
+4           True       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+6716       False       True       True        False          True   
+6717       False       True       True        False          True   
+6718       False       True       True        False          True   
+6719       False       True       True        False          True   
+6720       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+6716          False       False           True         False  
+6717          False       False           True         False  
+6718          False       False           True         False  
+6719          False       False           True         False  
+6720          False       False          False         False  
+
+[6721 rows x 14 columns]"
+5,chr6,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0            Gm3136       chr6   24343252   24343252            False   
+1            Mir182       chr6   30165992   30165992            False   
+2           mir-182       chr6   30165992   30165992            False   
+3       mmu-mir-182       chr6   30165992   30165992            False   
+4           Mirn182       chr6   30165992   30165992            False   
+...             ...        ...        ...        ...              ...   
+7144       EG667182       chr6  149434591  149434591            False   
+7145        Gm15785       chr6  149434591  149434591            False   
+7146        Gm38931       chr6  149554485  149554485            False   
+7147        Gm21814       chr6  149566082  149566082            False   
+7148  6620401J10Rik       chr6  149566082  149566082            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True      False        False         False   
+1          False       True       True         True          True   
+2          False       True       True         True          True   
+3          False       True       True         True          True   
+4          False       True       True         True          True   
+...          ...        ...        ...          ...           ...   
+7144       False       True      False        False         False   
+7145       False       True      False        False         False   
+7146       False      False      False        False         False   
+7147       False      False      False        False          True   
+7148       False      False      False        False          True   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+7144          False       False          False         False  
+7145          False       False          False         False  
+7146          False       False          False         False  
+7147          False       False          False         False  
+7148          False       False          False         False  
+
+[7149 rows x 14 columns]"
+6,chr7,"              name Chromosome      Start        End  DIDO3Tirso_mark  \
+0          Mir290a       chr7    3218626    3218626             True   
+1           Mir290       chr7    3218626    3218626            False   
+2      mmu-miR-290       chr7    3218626    3218626            False   
+3         mir-290a       chr7    3218626    3218626            False   
+4          Mirn290       chr7    3218626    3218626            False   
+...            ...        ...        ...        ...              ...   
+10036      Gm35086       chr7  145284011  145284011            False   
+10037       Mrgprf       chr7  145300909  145300909            False   
+10038     BC019711       chr7  145300909  145300909            False   
+10039         MrgF       chr7  145300909  145300909            False   
+10040         Mgrc       chr7  145300909  145300909            False   
+
+       DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0            True       True       True        False          True   
+1            True       True       True        False          True   
+2            True       True       True        False          True   
+3            True       True       True        False          True   
+4            True       True       True        False          True   
+...           ...        ...        ...          ...           ...   
+10036       False       True      False        False          True   
+10037       False       True      False        False          True   
+10038       False       True      False        False          True   
+10039       False       True      False        False          True   
+10040       False       True      False        False          True   
+
+       H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0              False       False           True          True  
+1              False       False           True          True  
+2              False       False           True          True  
+3              False       False           True          True  
+4              False       False           True          True  
+...              ...         ...            ...           ...  
+10036          False       False           True          True  
+10037          False       False          False         False  
+10038          False       False          False         False  
+10039          False       False          False         False  
+10040          False       False          False         False  
+
+[10041 rows x 14 columns]"
+7,chr8,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0            Pnpla6       chr8    3515235    3515235             True   
+1               Nte       chr8    3515235    3515235            False   
+2              MSws       chr8    3515235    3515235            False   
+3          AI661849       chr8    3515235    3515235            False   
+4           Tgfbr3l       chr8    4248214    4248214            False   
+...             ...        ...        ...        ...              ...   
+5760  2610044O15Rik       chr8  129234046  129234046            False   
+5761       Prxi-ps2       chr8  129252925  129252925            False   
+5762        Gm21399       chr8  129252925  129252925            False   
+5763         Gm1842       chr8  129252925  129252925            False   
+5764        Gm32856       chr8  129263388  129263388            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True      False       True        False          True   
+1           True      False       True        False          True   
+2           True      False       True        False          True   
+3           True      False       True        False          True   
+4          False       True       True         True          True   
+...          ...        ...        ...          ...           ...   
+5760       False      False      False        False         False   
+5761       False      False      False        False         False   
+5762       False      False      False        False         False   
+5763       False      False      False        False         False   
+5764       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+5760          False       False          False         False  
+5761          False       False          False         False  
+5762          False       False          False         False  
+5763          False       False          False         False  
+5764          False       False          False         False  
+
+[5765 rows x 14 columns]"
+8,chr9,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0     4931406C07Rik       chr9   15306448   15306448            False   
+1      mmu-mir-7650       chr9   15312611   15312611            False   
+2           Mir7650       chr9   15312611   15312611            False   
+3           Gm25500       chr9   15312611   15312611             True   
+4      LOC115487282       chr9   15313802   15313802            False   
+...             ...        ...        ...        ...              ...   
+6219           PR59       chr9  124476862  124476862            False   
+6220        Ppp2r3d       chr9  124476862  124476862            False   
+6221  PP2A B''-PR59       chr9  124476862  124476862            False   
+6222      PP2A PR59       chr9  124476862  124476862            False   
+6223         Ppp2r3       chr9  124476862  124476862            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True        False          True   
+1           True       True       True        False          True   
+2           True       True       True        False          True   
+3           True       True       True        False          True   
+4           True      False       True        False          True   
+...          ...        ...        ...          ...           ...   
+6219       False      False      False        False         False   
+6220       False      False      False        False         False   
+6221       False      False      False        False         False   
+6222       False      False      False        False         False   
+6223       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+6219          False       False          False         False  
+6220          False       False          False         False  
+6221          False       False          False         False  
+6222          False       False          False         False  
+6223          False       False          False         False  
+
+[6224 rows x 14 columns]"
+9,chr10,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0           Gm40592      chr10    4310710    4310710            False   
+1             Zbtb2      chr10    4388108    4388108            False   
+2            Gm1103      chr10    4388108    4388108            False   
+3     4930455C13Rik      chr10   21342055   21342055            False   
+4           Snora33      chr10   23785451   23785451             True   
+...             ...        ...        ...        ...              ...   
+5346        Gm35405      chr10  130536024  130536024            False   
+5347   LOC115487549      chr10  130557464  130557464            False   
+5348         Ftl-ps      chr10  130592901  130592901            False   
+5349       Ftl1-ps2      chr10  130592901  130592901            False   
+5350        Gm20746      chr10  130592901  130592901            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False      False       True        False          True   
+1          False       True       True        False          True   
+2          False       True       True        False          True   
+3          False       True       True        False          True   
+4           True       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+5346       False      False       True        False          True   
+5347       False      False      False        False         False   
+5348       False      False      False        False         False   
+5349       False      False      False        False         False   
+5350       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+5346          False       False          False          True  
+5347          False       False          False         False  
+5348          False       False          False         False  
+5349          False       False          False         False  
+5350          False       False          False         False  
+
+[5351 rows x 14 columns]"
+10,chr11,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0     4933428G20Rik      chr11   97500341   97500341             True   
+1           Gm11772      chr11  120238036  120238036            False   
+2            Rhbdd3      chr11    5098282    5098282            False   
+3              Ptag      chr11    5098282    5098282            False   
+4              Ppia      chr11    6415867    6415867             True   
+...             ...        ...        ...        ...              ...   
+7929  4933440L20Rik      chr11  121830218  121830218            False   
+7930  4930451E13Rik      chr11  121830218  121830218            False   
+7931   LOC115487895      chr11  121837390  121837390            False   
+7932        Gm12586      chr11  121855568  121855568            False   
+7933   LOC115487748      chr11  121906579  121906579            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True         True          True   
+1          False       True       True         True          True   
+2          False       True       True        False          True   
+3          False       True       True        False          True   
+4           True       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+7929       False       True      False         True          True   
+7930       False       True      False         True          True   
+7931       False       True       True         True          True   
+7932       False       True       True        False          True   
+7933        True      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0              True        True           True          True  
+1              True        True           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+7929           True        True          False         False  
+7930           True        True          False         False  
+7931           True        True          False         False  
+7932          False       False          False          True  
+7933          False       False           True         False  
+
+[7934 rows x 14 columns]"
+11,chr12,"              name Chromosome      Start        End  DIDO3Tirso_mark  \
+0     LOC115488064      chr12   17546146   17546146            False   
+1           Gdap10      chr12   32824116   32824116            False   
+2          Gdap-ps      chr12   32824116   32824116            False   
+3     LOC115488017      chr12   80117419   80117419            False   
+4     LOC115487943      chr12   83562022   83562022            False   
+...            ...        ...        ...        ...              ...   
+4884      EG668632      chr12  119609800  119609800            False   
+4885        Gm9280      chr12  119876639  119876639            False   
+4886      EG668633      chr12  119876639  119876639            False   
+4887       Tmem196      chr12  119945684  119945684            False   
+4888         Gm528      chr12  119945684  119945684            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True        False          True   
+1          False       True       True        False          True   
+2          False       True       True        False          True   
+3          False       True       True         True          True   
+4          False      False       True        False          True   
+...          ...        ...        ...          ...           ...   
+4884       False      False      False        False         False   
+4885       False      False      False        False         False   
+4886       False      False      False        False         False   
+4887       False      False      False        False          True   
+4888       False      False      False        False          True   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3              True        True           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+4884          False       False          False         False  
+4885          False       False          False         False  
+4886          False       False          False         False  
+4887           True       False          False         False  
+4888           True       False          False         False  
+
+[4889 rows x 14 columns]"
+12,chr13,"              name Chromosome      Start        End  DIDO3Tirso_mark  \
+0          Gm31683      chr13   40917769   40917769            False   
+1          Gm46412      chr13   46724685   46724685            False   
+2     LOC115488237      chr13   49684301   49684301            False   
+3     LOC115488214      chr13   51648199   51648199            False   
+4             SBP2      chr13   51651682   51651682            False   
+...            ...        ...        ...        ...              ...   
+4965  LOC115488137      chr13  120269925  120269925            False   
+4966       Gm39470      chr13  120282200  120282200            False   
+4967      BC147527      chr13  120300233  120300233            False   
+4968       Gm20900      chr13  120304666  120304666            False   
+4969        Tcstv3      chr13  120316862  120316862            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True       True        False          True   
+1          False       True       True        False          True   
+2           True      False       True        False          True   
+3          False       True       True        False          True   
+4          False       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+4965       False      False      False        False         False   
+4966       False      False      False        False         False   
+4967       False      False      False        False         False   
+4968       False      False      False        False         False   
+4969       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+4965          False       False          False         False  
+4966          False       False          False         False  
+4967          False       False          False         False  
+4968          False       False          False         False  
+4969          False       False          False         False  
+
+[4970 rows x 14 columns]"
+13,chr14,"                            name Chromosome      Start        End  \
+0                  2510008H07Rik      chr14   18270986   18270986   
+1                          Rpl15      chr14   18270986   18270986   
+2                          Fut11      chr14   20694968   20694968   
+3                  3110009G03Rik      chr14   20694968   20694968   
+4                       AI317183      chr14   20694968   20694968   
+...                          ...        ...        ...        ...   
+5047                       Fgf14      chr14  124677686  124677686   
+5048                  mFHF-4(1B)      chr14  124677686  124677686   
+5049  Tg(tetO-MAPT*P301L)4510Kha      chr14  124677686  124677686   
+5050                        Fhf4      chr14  124677686  124677686   
+5051                       FHF-4      chr14  124677686  124677686   
+
+      DIDO3Tirso_mark  DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  \
+0               False        True       True       True        False   
+1                True        True       True       True        False   
+2               False       False       True       True        False   
+3               False       False       True       True        False   
+4               False       False       True       True        False   
+...               ...         ...        ...        ...          ...   
+5047            False       False      False      False        False   
+5048            False       False      False      False        False   
+5049            False       False      False      False        False   
+5050            False       False      False      False        False   
+5051            False       False      False      False        False   
+
+      H3K4me3_mark  H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             True          False       False           True          True  
+1             True          False       False           True          True  
+2             True          False       False           True          True  
+3             True          False       False           True          True  
+4             True          False       False           True          True  
+...            ...            ...         ...            ...           ...  
+5047          True           True       False          False         False  
+5048          True           True       False          False         False  
+5049          True           True       False          False         False  
+5050          True           True       False          False         False  
+5051          True           True       False          False         False  
+
+[5052 rows x 14 columns]"
+14,chr15,"          name Chromosome      Start        End  DIDO3Tirso_mark  DIDO3_mark  \
+0      Snord72      chr15    5118421    5118421             True        True   
+1     MBII-240      chr15    5118421    5118421            False        True   
+2      Gm10250      chr15    5121172    5121172            False        True   
+3       Gm8047      chr15    6034828    6034828            False       False   
+4     EG666323      chr15    6034828    6034828            False       False   
+...        ...        ...        ...        ...              ...         ...   
+4278     Spt-2      chr15  103755498  103755498            False       False   
+4279   Gm21178      chr15  103827234  103827234            False       False   
+4280     Spt-1      chr15  103899312  103899312            False       False   
+4281     Mucl2      chr15  103899312  103899312            False       False   
+4282      Spt1      chr15  103899312  103899312            False       False   
+
+      CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  H3K27me3_mark  \
+0          True       True         True          True          False   
+1          True       True         True          True          False   
+2          True       True        False          True          False   
+3         False      False        False          True          False   
+4         False      False        False          True          False   
+...         ...        ...          ...           ...            ...   
+4278      False      False        False         False          False   
+4279      False      False        False         False          False   
+4280      False      False        False         False          False   
+4281      False      False        False         False          False   
+4282      False      False        False         False          False   
+
+      Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0          False           True          True  
+1          False           True          True  
+2          False           True          True  
+3          False           True          True  
+4          False           True          True  
+...          ...            ...           ...  
+4278       False          False         False  
+4279       False          False         False  
+4280       False          False         False  
+4281       False          False         False  
+4282       False          False         False  
+
+[4283 rows x 14 columns]"
+15,chr16,"               name Chromosome     Start       End  DIDO3Tirso_mark  \
+0              Usp7      chr16   8757067   8757067             True   
+1          AA617399      chr16   8757067   8757067            False   
+2            C80752      chr16   8757067   8757067            False   
+3          AU019296      chr16   8757067   8757067            False   
+4          AW548146      chr16   8757067   8757067            False   
+...             ...        ...       ...       ...              ...   
+3758          ORF25      chr16  97925795  97925795            False   
+3759  5830404H04Rik      chr16  97925795  97925795            False   
+3760        Gm41514      chr16  97940151  97940151            False   
+3761  C030010L15Rik      chr16  98008633  98008633            False   
+3762    Vmn2r-ps112      chr16  98030140  98030140            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False       True       True        False          True   
+1          False       True       True        False          True   
+2          False       True       True        False          True   
+3          False       True       True        False          True   
+4          False       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+3758       False      False       True         True          True   
+3759       False      False       True         True          True   
+3760       False      False       True        False         False   
+3761       False      False      False        False          True   
+3762       False       True      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+3758           True       False          False          True  
+3759           True       False          False          True  
+3760          False       False           True         False  
+3761          False       False           True         False  
+3762          False       False          False         False  
+
+[3763 rows x 14 columns]"
+16,chr17,"               name Chromosome     Start       End  DIDO3Tirso_mark  \
+0          EG621579      chr17   3155856   3155856            False   
+1            Gm6242      chr17   3155856   3155856            False   
+2           MRP-L18      chr17  12917787  12917787            False   
+3     1010001C05Rik      chr17  12917787  12917787            False   
+4            Mrpl18      chr17  12917787  12917787             True   
+...             ...        ...       ...       ...              ...   
+5520         Gm9416      chr17  94608149  94608149            False   
+5521        Gm41655      chr17  94671517  94671517            False   
+5522       EG668888      chr17  94803197  94803197            False   
+5523        Amd-ps7      chr17  94803197  94803197            False   
+5524   LOC115488862      chr17  94869988  94869988            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False      False       True        False          True   
+1          False      False       True        False          True   
+2           True      False       True         True          True   
+3           True      False       True         True          True   
+4           True      False       True         True          True   
+...          ...        ...        ...          ...           ...   
+5520       False      False      False        False         False   
+5521       False      False      False        False         False   
+5522       False      False       True        False         False   
+5523       False      False       True        False         False   
+5524        True      False       True        False          True   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+5520          False       False          False         False  
+5521          False       False          False         False  
+5522          False       False          False         False  
+5523          False       False          False         False  
+5524          False       False           True          True  
+
+[5525 rows x 14 columns]"
+17,chr18,"              name Chromosome     Start       End  DIDO3Tirso_mark  \
+0     LOC115489002      chr18  33795164  33795164            False   
+1     LOC115489001      chr18  34941300  34941300            False   
+2     mmu-mir-1949      chr18  35554567  35554567            False   
+3         mir-1949      chr18  35554567  35554567            False   
+4          Mir1949      chr18  35554567  35554567            False   
+...            ...        ...       ...       ...              ...   
+3047      Int6-ps2      chr18  90312201  90312201            False   
+3048        Gm7674      chr18  90322876  90322876            False   
+3049      EG665526      chr18  90322876  90322876            False   
+3050       Gm18280      chr18  90433337  90433337            False   
+3051  LOC115486049      chr18  90504615  90504615            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True        False          True   
+1           True       True       True        False          True   
+2           True       True       True        False          True   
+3           True       True       True        False          True   
+4           True       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+3047       False      False      False        False         False   
+3048       False      False      False        False         False   
+3049       False      False      False        False         False   
+3050       False      False      False        False         False   
+3051       False      False       True        False          True   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0              True       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+3047          False       False          False         False  
+3048          False       False          False         False  
+3049          False       False          False         False  
+3050          False       False          False         False  
+3051          False       False           True          True  
+
+[3052 rows x 14 columns]"
+18,chr19,"              name Chromosome     Start       End  DIDO3Tirso_mark  \
+0         AI605264      chr19   4154646   4154646            False   
+1             LPAP      chr19   4154646   4154646            False   
+2            LSM-1      chr19   4154646   4154646            False   
+3         CD-45-AP      chr19   4154646   4154646            False   
+4          Ptprcap      chr19   4154646   4154646            False   
+...            ...        ...       ...       ...              ...   
+3556        Gm7102      chr19  61176309  61176309            False   
+3557        Gm4242      chr19  61232935  61232935            False   
+3558       Gm18999      chr19  61255808  61255808            False   
+3559  LOC112577501      chr19  61258022  61258022            False   
+3560       Gm20762      chr19  61305295  61305295            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0          False      False       True        False          True   
+1          False      False       True        False          True   
+2          False      False       True        False          True   
+3          False      False       True        False          True   
+4          False      False       True        False          True   
+...          ...        ...        ...          ...           ...   
+3556       False      False      False        False          True   
+3557       False       True       True        False          True   
+3558       False      False      False        False          True   
+3559       False      False      False        False          True   
+3560       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+3556          False       False           True         False  
+3557          False       False          False          True  
+3558          False       False          False         False  
+3559          False       False          False         False  
+3560          False       False          False         False  
+
+[3561 rows x 14 columns]"
+19,chrX,"               name Chromosome      Start        End  DIDO3Tirso_mark  \
+0            Rbm3os       chrX    8145427    8145427             True   
+1     2900002K06Rik       chrX    8145427    8145427            False   
+2           Gm33135       chrX    8205707    8205707            False   
+3          mir-5617       chrX   20863182   20863182            False   
+4      mmu-mir-5617       chrX   20863182   20863182            False   
+...             ...        ...        ...        ...              ...   
+5448  4933400A11Rik       chrX  169779635  169779635            False   
+5449        Gm21887       chrX  170010526  170010526            False   
+5450            edr       chrX  170010526  170010526            False   
+5451           Asmt       chrX  170672644  170672644            False   
+5452          Hiomt       chrX  170672644  170672644            False   
+
+      DIDO3_mark  CTCF_mark  Rpb1_mark  Ring1B_mark  H3K4me3_mark  \
+0           True       True       True        False          True   
+1           True       True       True        False          True   
+2          False      False       True        False          True   
+3          False       True       True        False          True   
+4          False       True       True        False          True   
+...          ...        ...        ...          ...           ...   
+5448       False      False      False        False         False   
+5449       False      False       True        False          True   
+5450       False      False       True        False          True   
+5451       False      False      False        False         False   
+5452       False      False      False        False         False   
+
+      H3K27me3_mark  Suz12_mark  H3K36me3_mark  H3K27ac_mark  
+0             False       False           True          True  
+1             False       False           True          True  
+2             False       False           True          True  
+3             False       False           True          True  
+4             False       False           True          True  
+...             ...         ...            ...           ...  
+5448          False       False          False         False  
+5449           True       False          False          True  
+5450           True       False          False          True  
+5451          False       False          False         False  
+5452          False       False          False         False  
+
+[5453 rows x 14 columns]"

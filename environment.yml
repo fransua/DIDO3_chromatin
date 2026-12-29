@@ -1,0 +1,23 @@
+# Packages imported by the notebooks. Versions were not recorded in 2021; none are pinned.
+name: dido3
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.7
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - statsmodels
+  - pyranges
+  - networkx
+  - upsetplot
+  - scikit-misc   # loess, exploratory notebooks
+  - goatools      # exploratory notebooks
+  - ete3          # exploratory notebooks
+  - pysam
+  - jupyter
+  - pip
+  - pip:
+    - git+https://github.com/fransua/prognosTF   # provides meta_waffle
+  # installed separately: TADbit (https://github.com/3DGenomes/TADbit), Mustache (https://github.com/ay-lab/mustache)

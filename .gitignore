@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/genome/*.fa*
+data/genome/*.pickle
+data/apa/queries/
+results/randomizations/*/

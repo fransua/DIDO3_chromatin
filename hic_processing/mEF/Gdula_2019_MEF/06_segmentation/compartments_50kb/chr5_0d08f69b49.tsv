@@ -1,0 +1,18 @@
+#	start	end	rich in A	type
+chr5	61	710	0.41	B
+chr5	711	711	nan	A
+chr5	712	717	0.62	B
+chr5	718	718	nan	A
+chr5	719	720	0.98	B
+chr5	721	721	nan	A
+chr5	722	2293	0.40	B
+chr5	2294	2294	nan	A
+chr5	2295	2437	0.49	B
+chr5	2438	2439	1.06	A
+chr5	2440	2443	0.68	B
+chr5	2444	2444	nan	A
+chr5	2445	2452	0.53	B
+chr5	2453	2454	0.94	A
+chr5	2455	2455	nan	B
+chr5	2456	2456	nan	A
+chr5	2457	3035	0.46	B
