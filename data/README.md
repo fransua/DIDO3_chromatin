@@ -4,7 +4,7 @@
 
 | Path | Content | Source |
 |---|---|---|
-| `chipseq/DIDO3_peaks_mm10.bed` | 2,888 HA-DIDO3 ChIP-seq peaks, mm10 | Fütterer et al. 2017, remapped by T. Pons |
+| `chipseq/DIDO3_peaks_mm10.bed` | 2,888 HA-DIDO3 ChIP-seq peaks, mm10 | GSE85028 (Fütterer et al. 2017), remapped by T. Pons |
 | `chipseq/DIDO3_peaks_ChIPseeker_annotation.tsv` | ChIPseeker annotation of the DIDO3 peaks | T. Pons |
 | `chipseq/<mark>_peaks_mm10_<GSM>.bed` | Public peak sets lifted to mm10 | GEO sample in the file name |
 | `chipseq/PRC2_peaks_mm10_GSE120393_ChIA-PET.bed` | PRC2 ChIA-PET peaks | GSE120393 |

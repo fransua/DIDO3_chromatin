@@ -37,7 +37,7 @@ Notebooks and scripts use paths relative to their own folder, so run them from `
 
 | Data | Accession |
 |---|---|
-| HA-DIDO3 ChIP-seq peaks | GEO series of Fütterer et al. 2017 (accession as given in the manuscript) |
+| HA-DIDO3 ChIP-seq peaks | GSE85028 (SubSeries of GSE85029; Fütterer et al. 2017) |
 | RNAPII (Rpb1), H3K36me3, H3K4me3, H3K27ac, H3K27me3, CTCF, Ring1B, Suz12 peaks | GSM2645517, GSM2645511, GSM2645495, GSM2645513, GSM2645497, GSM2645515, GSM2645509, GSM2645507 (lifted to mm10) |
 | PRC2 ChIA-PET | GSE120393 |
 | RNA-seq, DIDO3 vs DIDO3ΔE16 ESC | GSE152346 |
