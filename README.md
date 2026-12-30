@@ -14,22 +14,24 @@ The code was written by François Serra between 2019 and 2021 at the Barcelona S
 
 | Path | What it does | Manuscript item |
 |---|---|---|
-| `notebooks/01_gene_table_and_TSS_profiles.ipynb` | Builds the gene table (expression change in DIDO3ΔE16, distance to each ChIP-seq mark) and plots mark density around TSSs against a random expectation | Binding around TSS |
-| `notebooks/02_aggregate_peak_analysis.ipynb` | Builds coordinate pairs and analyses aggregate peak analysis (APA) outputs: centre versus periphery test | APA panels |
-| `notebooks/03a_mark_overlaps_binned.ipynb` | Multi-way overlaps between DIDO3, RNAPII, CTCF, PRC2 and histone marks in 1 kb bins, against randomised bins | Overlap table and network |
-| `notebooks/03b_mark_overlaps_pairwise_distance.ipynb` | Pairwise overlaps: peaks within 1 kb of each other, against randomised positions | |
-| `notebooks/03c_mark_overlaps_pairwise_peak_overlap.ipynb` | Pairwise overlaps using real peak widths, against randomised positions | |
-| `notebooks/03d_mark_overlaps_promoters_intergenic.ipynb` | Same overlaps split into promoters and intergenic regions | |
-| `notebooks/04_compartments_loops_TADs.ipynb` | A/B compartments, loop classes and mark position around loop anchors and TAD borders, with randomised controls | Loops, TAD borders, compartments |
-| `scripts/randomize_overlaps_*.py` | The randomisations behind notebooks 03a to 03d, one script per notebook (plus an earlier 10 kb version). Each takes a seed as its argument. | |
-| `scripts/split_genomic_matrix.py` | Helper to split a TADbit genomic matrix | |
-| `data/input/` | Peak files, annotation and expression tables used as input | |
-| `data/processed/` | Tables produced by notebook 01 and read by the others | |
-| `data/apa/output/` | APA matrices (text) for 48 comparisons in mESC and MEF, read by notebook 02 | |
-| `results/randomizations/` | Outputs of the randomisation scripts, one archive per script | |
-| `hic_processing/` | TADbit job histories (every command parameter) and the compartment tables for the three Hi-C datasets | Hi-C processing |
-| `figures/` | Plots as produced in 2021 | |
-| `exploratory/`, `legacy/` | Analyses that are not in the manuscript, and earlier versions kept for the record | |
+| `notebooks/01_gene_table_and_TSS_profiles.ipynb` | Builds the gene table (expression change in DIDO3ΔE16, distance to each ChIP-seq mark) and plots mark density around TSSs against a random expectation | Supplementary Figure S4 |
+| `notebooks/02_aggregate_peak_analysis.ipynb` | Builds coordinate pairs and analyses aggregate peak analysis (APA) outputs: centre versus periphery test | Figure 4D |
+| `notebooks/03a_mark_overlaps_binned.ipynb` | Multi-way overlaps between DIDO3, RNAPII, CTCF, PRC2 and histone marks in 1 kb bins, against randomised bins | Not shown (alternative to Figure 2A) |
+| `notebooks/03b_mark_overlaps_pairwise_distance.ipynb` | Pairwise overlaps: peaks within 1 kb of each other, against randomised positions | Not shown (alternative to Figure 2A) |
+| `notebooks/03c_mark_overlaps_pairwise_peak_overlap.ipynb` | Pairwise overlaps using real peak widths, against randomised positions | Overlap counts quoted in Results with Figure 2A (e.g. 2,269 of 2,888 DIDO3 peaks overlap RPB1) |
+| `notebooks/03d_mark_overlaps_promoters_intergenic.ipynb` | Same overlaps split into promoters and intergenic regions | Figure 2A, networks (all, promoter and intergenic marks) |
+| `notebooks/04_compartments_loops_TADs.ipynb` | A/B compartments, loop classes and mark position around loop anchors and TAD borders, with randomised controls | Figure 3A–B (loops), 3C (TAD borders), 3D–E (compartments) |
+| `scripts/randomize_overlaps_*.py` | The randomisations behind notebooks 03a to 03d, one script per notebook (plus an earlier 10 kb version). Each takes a seed as its argument. | Figure 2A (significance of the network edges) |
+| `scripts/split_genomic_matrix.py` | Helper to split a TADbit genomic matrix | None (helper) |
+| `data/input/` | Peak files, annotation and expression tables used as input | Supplementary File 1 (`expression/`), Supplementary File 2 (`chipseq/DIDO3_peaks_ChIPseeker_annotation.tsv`) |
+| `data/processed/` | Tables produced by notebook 01 and read by the others | Intermediate; feeds Figures 2A, 3, 4D and Supplementary Figure S4 |
+| `data/apa/output/` | APA matrices (text) for 48 comparisons in mESC and MEF, read by notebook 02 | Figure 4C (`mESC_all_VS_H3K36me3.txt`) and 4D |
+| `results/randomizations/` | Outputs of the randomisation scripts, one archive per script | Figure 2A (`promoters_intergenic.tar.gz`) |
+| `hic_processing/` | TADbit job histories (every command parameter) and the compartment tables for the three Hi-C datasets | Appendix 1 (Hi-C data processing); the Hi-C processing behind Figures 3 and 4B–D |
+| `figures/` | Plots as produced in 2021 | Unassembled panels of Figures 3A–B and 4D; graphical abstract |
+| `exploratory/`, `legacy/` | Analyses that are not in the manuscript, and earlier versions kept for the record | None |
+
+Figure and table numbers follow the eLife submission. Three manuscript items that rest on these data have no code here: the percentages table in Figure 2A and Supplementary Table S2 come from ChIPseeker (run by T. Pons); the polar plot in Figure 4C was drawn with `meta_waffle`; the code for the bar chart in Figure 4B (peaks per A/B compartment at 50 kb) is not in this repository.
 
 Notebooks and scripts use paths relative to their own folder, so run them from `notebooks/` or `scripts/`.
 
